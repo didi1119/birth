@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sourceName": "2026 12月班表 12_2更新.xlsx",
-  "publishedAt": "2026-12-02T10:31:00.152Z",
+  "publishedAt": "2026-12-02T10:33:43.071Z",
   "shifts": [
     {
       "date": "2026-12-01",
@@ -269,37 +269,11 @@
       "day": 6,
       "weekday": "日",
       "employee": "邱馨慧",
-      "start": "11:00",
-      "end": "20:00",
-      "hours": 8,
-      "status": "work",
-      "note": "",
-      "sheet": "工作表1"
-    },
-    {
-      "date": "2026-12-06",
-      "monthKey": "2026-12",
-      "day": 6,
-      "weekday": "日",
-      "employee": "邱馨慧",
       "start": "",
       "end": "",
       "hours": 0,
       "status": "off",
       "note": "休",
-      "sheet": "工作表1"
-    },
-    {
-      "date": "2026-12-06",
-      "monthKey": "2026-12",
-      "day": 6,
-      "weekday": "日",
-      "employee": "蔡岱倪",
-      "start": "14:00",
-      "end": "20:00",
-      "hours": 5.5,
-      "status": "work",
-      "note": "",
       "sheet": "工作表1"
     },
     {
@@ -1658,14 +1632,14 @@
     {
       "name": "邱馨慧",
       "role": "",
-      "shifts": 23,
-      "hours": 184
+      "shifts": 22,
+      "hours": 176
     },
     {
       "name": "蔡岱倪",
       "role": "",
-      "shifts": 21,
-      "hours": 127
+      "shifts": 20,
+      "hours": 121.5
     }
   ],
   "dayNotes": {
