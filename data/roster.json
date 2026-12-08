@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sourceName": "2026 12月班表 12_2更新.xlsx",
-  "publishedAt": "2026-12-02T10:33:43.071Z",
+  "sourceName": "2026 12月班表 12_8更新.xlsx",
+  "publishedAt": "2026-12-08T03:53:23.469Z",
   "shifts": [
     {
       "date": "2026-12-01",
@@ -386,11 +386,11 @@
       "day": 8,
       "weekday": "二",
       "employee": "蔡岱倪",
-      "start": "14:30",
-      "end": "18:30",
-      "hours": 4,
-      "status": "work",
-      "note": "",
+      "start": "",
+      "end": "",
+      "hours": 0,
+      "status": "off",
+      "note": "休",
       "sheet": "工作表1"
     },
     {
@@ -412,11 +412,11 @@
       "day": 8,
       "weekday": "二",
       "employee": "Bei",
-      "start": "",
-      "end": "",
-      "hours": 0,
-      "status": "off",
-      "note": "休",
+      "start": "09:30",
+      "end": "18:30",
+      "hours": 8,
+      "status": "work",
+      "note": "",
       "sheet": "工作表1"
     },
     {
@@ -1140,11 +1140,11 @@
       "day": 22,
       "weekday": "二",
       "employee": "Bei",
-      "start": "09:30",
-      "end": "18:30",
-      "hours": 8,
-      "status": "work",
-      "note": "",
+      "start": "",
+      "end": "",
+      "hours": 0,
+      "status": "off",
+      "note": "休",
       "sheet": "工作表1"
     },
     {
@@ -1638,8 +1638,8 @@
     {
       "name": "蔡岱倪",
       "role": "",
-      "shifts": 20,
-      "hours": 121.5
+      "shifts": 19,
+      "hours": 117.5
     }
   ],
   "dayNotes": {
